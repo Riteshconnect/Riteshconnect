@@ -1,16 +1,30 @@
-## Hi there 👋
+👋 Hi, I'm Ritesh Kumar
+Backend Developer | Node.js | Express | MongoDB | MySQL
 
-<!--
-**Riteshconnect/Riteshconnect** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 I build secure, scalable backend systems with clean architecture.
+🎯 Currently focused on Node.js + Express + Database-driven apps.
+💼 Actively looking for Backend Developer roles.
 
-Here are some ideas to get you started:
+🔧 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Backend: Node.js, Express.js
+
+Databases: MongoDB (Mongoose), MySQL (Sequelize)
+
+Auth: JWT, bcrypt
+
+Testing: Jest, Supertest
+
+Other: REST APIs, MVC, Git, GitHub
+
+📌 Featured Projects
+
+🔹 Portfolio Showcase API – Production ready backend with JWT, Socket.io, dual DB
+🔹 WanderLust – Hotel booking backend with auth + bookings
+🔹 Task Manager – CRUD tasks with clean routing + validation
+
+📫 Contact Me
+
+📧 riteshkumar12040211@gmail.com
+
+📱 7319824712
